@@ -47,3 +47,5 @@ To create an AI-enabled platform that:
 - Feels like a **partner**, not a tool.  
 - **Reduces admin** and increases conversion.  
 - Makes the sales process more **human, effective, and fun.**
+
+Next steps:
