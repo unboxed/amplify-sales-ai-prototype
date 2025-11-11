@@ -49,3 +49,4 @@ To create an AI-enabled platform that:
 - Makes the sales process more **human, effective, and fun.**
 
 Next steps:
+Work on synthetic data
